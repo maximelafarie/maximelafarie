@@ -1,9 +1,9 @@
-![](img/word.1795796659998.png)
-![](img/vote.1795796659998.png)
-![](img/definition.1795796659998.png)
-![](img/example.1795796659998.png)
+![](img/word.1796394764290.png)
+![](img/vote.1796394764290.png)
+![](img/definition.1796394764290.png)
+![](img/example.1796394764290.png)
 
-<sub>Authored by: _Martin Spencer_ · See [original post](https://www.urbandictionary.com/define.php?term=Bulgo&defid=2678775)</sub>
+<sub>Authored by: _Breee😴_ · See [original post](https://www.urbandictionary.com/define.php?term=RBNC&defid=16954302)</sub>
 
 <sub>The words and definitions displayed in the images are automatically retrieved from [Urban Dictionary](https://www.urbandictionary.com), and are not manually selected.
 As a result, some terms may be offensive, inappropriate, or controversial. Viewer discretion is advised.
